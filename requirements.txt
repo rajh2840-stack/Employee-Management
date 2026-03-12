@@ -1,0 +1,3 @@
+# Employee Management System
+# Python 3.8+ (tkinter and sqlite3 are built-in)
+# No external packages required
